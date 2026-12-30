@@ -1,0 +1,6 @@
+{
+  "appId": "com.toned.app",
+  "appName": "TONED",
+  "webDir": "www",
+  "server": { "url": "https://fotness-apl.alihabashy2003.workers.dev", "errorPath": "index.html" }
+}
